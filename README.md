@@ -1,3 +1,4 @@
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMPhW5Mpt2EkFAeEkKsoQsq3iDehDN1gxE3ex6XiRw57 morgan@aristotle
 
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEhMVjlkWyLneUZexzXwHVc90hXyLth6P/ADjDKMQcuh morgan@epictetus
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBfj8onBksNShv8N5C7k0zvsxoab3DUq92LcnQSrM69c morgan@Zeno
